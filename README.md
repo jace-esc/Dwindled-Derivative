@@ -8,6 +8,10 @@ This repository contains code for the *Dwindled Derivative* project, a continuat
 ## Original ECE103 Showcase
 - **ram_test_v2**: Implements a "fade to black" visual effect, symbolizing the inevitable end and decay of memory.
 
+![Showcase Backboard](photos/board.jpg)
+
+![Prototype](photos/prototype.jpg)
+
 ## Level-Up Challenge
 - **picamera_svd.py**: Utilizes SVD compression to represent memory reduction, reflecting how prior experiences lose importance over time.
 
